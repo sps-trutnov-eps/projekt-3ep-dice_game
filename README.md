@@ -1,3 +1,5 @@
+> Žákovský projekt třídy 3.EP, školní rok 2025/26, SPŠ Trutnov. Projekt se už neudržuje.
+
 # Dice Game
 
 Webová hra Farkle (kostková hra) pro jednoho nebo dva hráče, postavená na Node.js a Express.
