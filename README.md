@@ -57,3 +57,7 @@ Pokud hráč hodí a žádná kostka nepřinese body, přijde o všechny body v 
 - Globální žebříček hráčů se statistikami výher, proher a sérií
 - Wildcard kostka
 - Systém streaks
+
+## Autoři
+
+Matěj Kubíček, Eva Brátová, Karel Čapek
